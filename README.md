@@ -2,7 +2,7 @@
 
 A RESTful backend API for a doctor appointment and healthcare management platform. PH Healthcare is designed to connect patients, doctors, and administrators through a centralized healthcare system.
 
-**Current Status:** Early Development — Authentication is currently implemented. Appointment management, doctor schedules, payments, and other platform modules are planned.(not fully completed)
+**Current Status:** Early Development — Authentication is currently implemented. Appointment management, doctor schedules, payments, and other platform modules are planned.
 
 **Tech Stack:** Node.js · Express 5 · TypeScript · Prisma 7 · PostgreSQL · JWT Authentication
 
