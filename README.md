@@ -13,8 +13,6 @@ A RESTful backend API for a doctor appointment and healthcare management platfor
 
 **Health Check:** [https://ph-healthcare-backend-lac.vercel.app/](https://ph-healthcare-backend-lac.vercel.app/)
 
-**Local Development:** `http://localhost:5000`
-
 **API Base Path:** `/api/v1`
 
 The backend is deployed on Vercel. The health-check endpoint can be used to verify that the API is responding.
